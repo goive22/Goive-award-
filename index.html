@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GOIVE 22 Awards 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;900&display=swap" rel="stylesheet">
+<script>
+/* =====================================================
+   الإعدادات: عدّل من هنا بس
+   الصور: حطها في فولدر images بالأسماء دي
+   c1-1.jpg  = الكاتوجري 1 المرشح 1
+   c1-2.jpg  = الكاتوجري 1 المرشح 2 ... وهكذا لحد c11-3.jpg
+   اللوجو: images/logo.png
+   ===================================================== */
+const CONFIG = {
+  endpoint: "https://script.google.com/macros/s/AKfycbyL7Jd3b-rsAKYq7vn7pbcqEh5uZ2KeFKhu1BprKMPCQc-cfP2XjlO-8Vs2DiDWjs3rxA/exec",   // رابط استقبال الأصوات (فاضي = تجريبي على المتصفح بس)
+  deadline: "",   // ميعاد انتهاء التصويت مثال: "2026-12-31T23:59:00" (فاضي = مفتوح)
+  categories: [
+    { ar: "الأعمال الأكثر ظلمًا", en: "Most Underrated Works", nominees: [
+      { name: "Hell's Paradise: Jigokuraku", note: "Season 2" },
+      { name: "Absolute Martian Manhunter" },
+      { name: "Control", note: "Video Game" } ] },
+    { ar: "أفضل مشهد قتالي", en: "Best Fight Scene", nominees: [
+      { name: "Spider-Man: Brand New Day" },
+      { name: "Avatar aang: The last AirBinder" },
+      { name: "Avengers: Doomsday" } ] },
+    { ar: "أفضل أداء تمثيلي", en: "Best Acting Performance", nominees: [
+      { name: "Tom Holland", note: "Peter Parker / Spider-Man – Brand New Day" },
+      { name: "Ryan Gosling", note: "Ryland Grace – Project Hail Mary" },
+      { name: "Josh Keaton", note: "Agent Spider – Invincible S2 E8" } ] },
+    { ar: "أفضل شرير", en: "Best Villain", nominees: [
+      { name: "Doctor Doom", note: "Avengers: Doomsday" },
+      { name: "Thragg", note: "Invincible – Season 4" },
+      { name: "Apocalypse", note: "X-Men '97 – Season 2" } ] },
+    { ar: "أفضل شخصية رئيسية", en: "Best Main Character", nominees: [
+      { name: "SpiderMan", note: "Peter Parker – Brand New Day" },
+      { name: "Ryland Grace", note: "Project Hail Mary" },
+      { name: "Paul Atreides", note: "Dune: Part Three" } ] },
+    { ar: "أكبر خيبة أمل", en: "Biggest Disappointment", nominees: [
+      { name: "From", note: "Season 4" },
+      { name: "The Boys", note: "Season 5" },
+      { name: "The Amazing Digital Circus", note: "Season 1" } ] },
+    { ar: "أفضل مسلسل كرتون", en: "Best Animated Series", nominees: [
+      { name: "Invincible", note: "Season 4" },
+      { name: "Regular Show: The Lost Tapes", note: "Season 1" },
+      { name: "X-Men '97", note: "Season 2" } ] },
+    { ar: "أفضل فيلم أبطال خارقين", en: "Best Superhero Movie", nominees: [
+      { name: "Spider-Man: Brand New Day" },
+      { name: "Avengers: Doomsday" },
+      { name: "Clayface" } ] },
+    { ar: "مفاجأة السنة", en: "Biggest Surprise of the Year", nominees: [
+      { name: "Widow's Bay", note: "Season 1" },
+      { name: "Resident Evil", note: "2026 Film" },
+      { name: "Obsession", note: "2026 Film" } ] },
+    { ar: "أفضل أنمي في السنة", en: "Best Anime of the Year", nominees: [
+      { name: "Jujutsu Kaisen", note: "Season 3 – The Culling Game Part 1" },
+      { name: "Re:ZERO", note: "Season 4" },
+      { name: "Black Clover", note: "Season 2" } ] },
+    { ar: "أفضل كوميك", en: "Best Comic Book", nominees: [
+      { name: "Bleeding Hearts" },
+      { name: "Absolute Martian Manhunter" },
+      { name: "Jujutsu Kaisen Modulo" } ] }
+  ]
+};
+</script>
+<style>
+:root{--bg:#12041c;--pur:#b026ff;--pur2:#7a0fc4;--ink:#000;--paper:#f3f3f3;--mute:#c9b3da}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;color-scheme:dark}
+body{font-family:'Cairo',Tahoma,sans-serif;background:var(--bg);color:#fff;min-height:100vh;
+  background-image:radial-gradient(ellipse at 50% -10%,#5b12894d,transparent 60%),radial-gradient(#b026ff22 1.4px,transparent 1.6px);background-size:auto,22px 22px}
+button{font:inherit;cursor:pointer;border:0;color:inherit;background:none}
+.hero{text-align:center;padding:28px 16px 12px}
+.hero img{width:min(78vw,380px);height:auto;filter:drop-shadow(0 0 28px #b026ff88);animation:pop .8s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes pop{from{transform:scale(.7) rotate(-4deg);opacity:0}}
+.hero h1{font-weight:900;font-size:clamp(26px,6vw,44px);margin-top:10px}
+.hero p{color:var(--mute);max-width:460px;margin:6px auto 0;line-height:1.7}
+.go{display:inline-block;margin-top:18px;padding:12px 34px;font-weight:900;font-size:18px;background:var(--paper);color:#000;border:3px solid #000;border-radius:14px;box-shadow:0 5px 0 var(--pur),0 0 0 3px var(--pur);transition:transform .15s}
+.go:active{transform:translateY(4px)}
+.bar{position:sticky;top:0;z-index:5;background:#12041cee;backdrop-filter:blur(6px);padding:8px 16px;border-bottom:2px solid #b026ff44;display:flex;align-items:center;gap:12px;font-weight:700;font-size:14px}
+.bar i{flex:1;height:10px;border-radius:9px;background:#2a0b3f;overflow:hidden;border:2px solid #000}
+.bar b{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pur2),var(--pur));transition:width .4s}
+main{max-width:860px;margin:0 auto;padding:10px 12px 40px}
+.cat{margin:26px 0 34px;scroll-margin-top:60px}
+.ch{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.num{flex:none;width:46px;height:46px;display:grid;place-items:center;font-weight:900;font-size:22px;color:#000;background:var(--paper);border:3px solid #000;border-radius:50%;box-shadow:0 0 0 3px var(--pur)}
+.ch h2{font-size:clamp(20px,4.6vw,28px);font-weight:900;line-height:1.2}
+.ch small{display:block;color:var(--mute);font-size:13px;direction:ltr;text-align:right;font-weight:500}
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(6px,2vw,16px)}
+.card{position:relative;display:flex;flex-direction:column;text-align:center;background:var(--paper);color:#000;border:3px solid #000;border-radius:16px;overflow:hidden;box-shadow:0 0 0 0 var(--pur);transition:transform .2s,box-shadow .2s,opacity .2s}
+.card:hover{transform:translateY(-3px)}
+.pic{position:relative;aspect-ratio:4/5;background:repeating-linear-gradient(45deg,#d9c3ea,#d9c3ea 10px,#cdb2e2 10px,#cdb2e2 20px);border-bottom:3px solid #000;display:grid;place-items:center}
+.pic .ph{font-weight:900;font-size:clamp(34px,9vw,64px);color:#7a0fc4aa}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.meta{padding:8px 6px 10px;direction:ltr;flex:1}
+.meta strong{display:block;font-size:clamp(12px,3vw,16px);line-height:1.25;font-weight:900}
+.meta span{display:block;margin-top:3px;font-size:clamp(10px,2.4vw,12px);color:#555;line-height:1.3}
+.tick{position:absolute;top:8px;left:8px;width:34px;height:34px;border-radius:50%;background:var(--pur);border:3px solid #000;display:grid;place-items:center;font-size:18px;color:#fff;font-weight:900;transform:scale(0);transition:transform .3s cubic-bezier(.2,1.8,.4,1)}
+.cat.has .card{opacity:.55}
+.cat.has .card.on{opacity:1;transform:translateY(-4px) scale(1.02);box-shadow:0 0 0 4px var(--pur),0 0 30px #b026ffaa}
+.card.on .tick{transform:scale(1)}
+.card:focus-visible,.go:focus-visible,.send:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.end{text-align:center;padding:10px 0 50px}
+.send{padding:14px 40px;font-weight:900;font-size:19px;border-radius:16px;background:var(--pur);color:#fff;border:3px solid #000;box-shadow:0 6px 0 #000}
+.send:disabled{background:#3a2150;color:#8c76a0;cursor:not-allowed}
+.send:not(:disabled):active{transform:translateY(5px);box-shadow:0 1px 0 #000}
+.note{color:var(--mute);font-size:13px;margin-top:14px}
+.thanks{min-height:80vh;display:grid;place-items:center;text-align:center;padding:20px}
+.thanks img{width:min(70vw,300px);animation:pop .8s cubic-bezier(.2,1.4,.4,1) both}
+.thanks h2{font-size:30px;font-weight:900;margin-top:14px}
+.thanks p{color:var(--mute);margin-top:8px;line-height:1.7}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const $app = document.getElementById('app');
+const N = CONFIG.categories.length;
+const sel = {};
+const store = {
+  get(k){ try{ return localStorage.getItem(k) }catch(e){ return null } },
+  set(k,v){ try{ localStorage.setItem(k,v) }catch(e){} }
+};
+function mk(tag, cls, txt){ const e = document.createElement(tag); if(cls) e.className = cls; if(txt != null) e.textContent = txt; return e; }
+
+function thanks(msg){
+  $app.replaceChildren();
+  const w = mk('div','thanks'), d = mk('div');
+  const im = new Image(); im.src = 'images/logo.png'; im.alt = 'GOIVE';
+  d.append(im, mk('h2','',msg), mk('p','','شكرًا إنك شاركت في GOIVE 22 Awards. النتائج هتتعلن في الفيديو، خليك متابعنا.'));
+  w.append(d); $app.append(w);
+}
+
+function closed(){ return CONFIG.deadline && Date.now() > new Date(CONFIG.deadline).getTime(); }
+
+function pic(i, j, name){
+  const p = mk('div','pic'); p.append(mk('span','ph',name[0]));
+  const ex = ['jpg','png','webp','jpeg']; let k = 0;
+  const im = new Image(); im.alt = '';
+  const base = `images/${name.split(':')[0]}`;
+  im.onerror = () => { k++; if(k < ex.length) im.src = `${base}.${ex[k]}`; else im.remove(); };
+  im.src = `${base}.${ex[k]}`
+  p.append(im); return p;
+}
+
+function build(){
+  if(store.get('goive22_voted')) return thanks('انت صوّت قبل كده');
+  if(closed()) return thanks('التصويت خلص');
+  const hero = mk('section','hero');
+  const logo = new Image(); logo.src = 'images/logo.png'; logo.alt = 'GOIVE';
+  const go = mk('button','go','ابدأ التصويت');
+  go.onclick = () => document.getElementById('c0').scrollIntoView();
+  hero.append(logo, mk('h1','','جوايز GOIVE 22 · 2026'),
+    mk('p','',`اختار مرشحك المفضل في ${N} كاتوجري. صوت واحد لكل شخص، واختيارك بيتحسب لما تضغط إرسال.`), go);
+
+  const bar = mk('div','bar'), cnt = mk('span','','0 / ' + N), tr = mk('i'), fill = mk('b');
+  tr.append(fill); bar.append(cnt, tr);
+
+  const main = mk('main'), send = mk('button','send','ارسل أصواتك'); send.disabled = true;
+  CONFIG.categories.forEach((c, i) => {
+    const sec = mk('section','cat'); sec.id = 'c' + i;
+    const h = mk('div','ch'), t = mk('div');
+    const sm = mk('small','',c.en); t.append(mk('h2','',c.ar), sm);
+    h.append(mk('div','num',String(i+1)), t);
+    const row = mk('div','row');
+    c.nominees.forEach((n, j) => {
+      const b = mk('button','card'); b.type = 'button'; b.setAttribute('aria-pressed','false');
+      const m = mk('div','meta'); m.append(mk('strong','',n.name)); if(n.note) m.append(mk('span','',n.note));
+      b.append(pic(i,j,n.name), m, mk('span','tick','✓'));
+      b.onclick = () => {
+        sel[i] = j;
+        row.querySelectorAll('.card').forEach((x, k) => { x.classList.toggle('on', k === j); x.setAttribute('aria-pressed', k === j); });
+        sec.classList.add('has');
+        const done = Object.keys(sel).length;
+        cnt.textContent = done + ' / ' + N; fill.style.width = (done / N * 100) + '%';
+        send.disabled = false; send.textContent = done === N ? 'ارسل أصواتك' : `ارسل أصواتك (${done}/${N})`;
+        const nx = document.getElementById('c' + (i+1));
+        if(nx) setTimeout(() => nx.scrollIntoView(), 450);
+      };
+      row.append(b);
+    });
+    sec.append(h, row); main.append(sec);
+  });
+  const end = mk('div','end'); end.append(send, mk('p','note','تقدر ترسل وانت مختار بعض الكاتوجريز بس، بس مش هتقدر تصوّت تاني.'));
+  main.append(end);
+
+  send.onclick = async () => {
+    if(closed()) return thanks('التصويت خلص');
+    send.disabled = true; send.textContent = 'جاري الإرسال...';
+    const votes = {}; CONFIG.categories.forEach((c, i) => { if(i in sel) votes[c.en] = c.nominees[sel[i]].name; });
+    const payload = { id: (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2)), time: new Date().toISOString(), votes };
+    try{
+      if(CONFIG.endpoint) await fetch(CONFIG.endpoint, { method:'POST', mode:'no-cors', body: JSON.stringify(payload) });
+      else store.set('goive22_demo_votes', JSON.stringify(payload));
+      store.set('goive22_voted', '1');
+      thanks('تم تسجيل صوتك 🔥');
+      window.scrollTo(0, 0);
+    }catch(e){
+      send.disabled = false; send.textContent = 'حصلت مشكلة، جرب تاني';
+    }
+  };
+  $app.append(hero, bar, main);
+}
+build();
+</script>
+</body>
+</html>
